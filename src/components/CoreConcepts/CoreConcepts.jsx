@@ -1,4 +1,7 @@
+import './CoreConcepts.css'
+
 export default function CoreConcept({image, title, description}){
+    //props
 return(
   <li>
     <img src={image} alt={image} />

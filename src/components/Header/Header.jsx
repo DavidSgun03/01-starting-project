@@ -1,5 +1,7 @@
-import reactImg from './assets/react-core-concepts.png';
-const reactDescriptions = ['Fundemental', 'Crucial', 'Core']
+import reactImg from '../../assets/react-core-concepts.png';
+const reactDescriptions = ['Fundemental', 'Crucial', 'Core'];
+import './Header.css';
+
   function genRandomInt(max){
     return Math.floor(Math.random() * (max+1));
   }
@@ -15,6 +17,6 @@ export default function Header(){
           app you are going to build!
         </p>
       </header>
-      
+        
   );
 }
