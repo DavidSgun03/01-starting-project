@@ -1,13 +1,13 @@
 import './TabButton.css';
 
-export default function TabButton({children, onSelect}){
+export default function TabButton({children, onSelect, isSelected}){
     function handleClick(){
-        console.log('Hello World');
+        console.log('Tab Button return');
     }
     //closure
     return(
         <li>
-            <button onClick={onSelect}>{children}</button>
+            <button className = {isSelected ? 'active' : ''} onClick={onSelect}>{children}</button>
         </li>
     )
 }
